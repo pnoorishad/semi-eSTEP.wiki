@@ -1,6 +1,4 @@
-<h1> Here is a (not yet complete) list of tools in use in patty project:
-
-<h2> Analytics
+<h3> Analytics
 __Registration:__
 
  
