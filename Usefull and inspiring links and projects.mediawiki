@@ -1,12 +1,15 @@
 __Links:__
 
 * Basic tutorials on networks: http://www.clementlevallois.net
+* Good hints on Javascript: https://github.com/NLeSC/kb/wiki/JavaScript
+* Simple to follow tutorial on Javascript: https://www.youtube.com/user/learncodeacademyLearnCode 
 
 __Porjects:__
 
 __Jurrian Spaaks__ and __Stefan Verhoeven__ pointed out these projects as spins off of our (direct/indirect) conversation over this project:
 
-* http://blogs.oii.ox.ac.uk/vis/?page_id=115 (as potential visual interface)
+* as potential visual interface
+** http://blogs.oii.ox.ac.uk/vis/?page_id=115 (): https://github.com/oxfordinternetinstitute/InteractiveVis/
 * http://www.yasiv.com/amazon#/Search?q=Cryptonomicon&category=Books&lang=US (as potential visual interface)
 * https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Introduction (has a web-app). Try this: http://dbpedia-spotlight.github.io/demo/". Apparently, you can get a JSON file from this.... Need to try it myself...
 
