@@ -1,11 +1,12 @@
 <h2> Analytics
 
-__Registration:__
+<h3> Registration
 
-* applications:
-* libraries:
+* applications: ClouldCompare
+* libraries: PCL, libLAS
+* Algorithms: Registration (generalized ICP, non-linear ICP. Iterative closest point), Segmentation, Identification
 
-__Images to pointclouds:__
+<h3> Images to pointclouds
 
 * applications: imagemagick, meshlab, matlab, sift (keypoint detection), bundler (bundle adjustment), PMVS2 (clustering)
 * libraries: libboost-dev, libgsl0-dev, libxext-dev, libjpeg-dev, liblapack-dev, liblapacke-dev
@@ -18,8 +19,11 @@ __Images to pointclouds:__
 
 <h2> Visualization/ GUI
 
-* applications:
+* applications: WCS (Web Coverage Service), Rasdaman, GeoServer
 * libraries:
 
-__Existing visualization tools:__
+__Existing similar project to patty visualization:__
 
+* The Australian Euclideon
+* The British ScanLAB
+* 
