@@ -2,9 +2,10 @@
 
 <h3> Registration
 
+The following tools are used:
 * applications: ClouldCompare
 * libraries: PCL, libLAS
-* Algorithms: Registration (generalized ICP, non-linear ICP. Iterative closest point), Segmentation, Identification
+* Algorithms: Registration (generalized ICP, non-linear ICP. Iterative closest point), Segmentation, Identification.
 
 <h3> Images to pointclouds
 
