@@ -7,7 +7,7 @@ _To explore DBpedia_, for our case, find similar technologies to what we already
 
 _one SPARQL query example_: # object is from type #Software and combine it with objects from type #Work:
 
-'''sparql
+'''javascript
 PREFIX dbpedia0: <http://dbpedia.org/ontology/>
 PREFIX dbpprop: <http://dbpedia.org/property/>
 
