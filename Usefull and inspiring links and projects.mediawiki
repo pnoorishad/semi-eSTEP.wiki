@@ -3,6 +3,7 @@
 * Basic tutorials on networks: http://www.clementlevallois.net
 * Good hints on Javascript: https://github.com/NLeSC/kb/wiki/JavaScript
 * Simple to follow tutorial on Javascript: https://www.youtube.com/user/learncodeacademyLearnCode 
+* Jurrian's collections of information about this project: https://github.com/jspaaks/estep-graphdb/wiki
 
 '''Porjects:'''
 
