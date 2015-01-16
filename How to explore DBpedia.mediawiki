@@ -1,11 +1,11 @@
-_To explore DBpedia_, for our case, find similar technologies to what we already know of, one needs the following links (e.g. we know a software called CloudCompare):
+*To explore DBpedia*, for our case, find similar technologies to what we already know of, one needs the following links (e.g. we know a software called CloudCompare):
 
 * http://en.wikipedia.org/wiki/CloudCompare (the corresponding wikipedia page)
 * http://dbpedia.org/page/CloudCompare (the corresponding triple page)
 * http://mappings.dbpedia.org/server/ontology/classes (all classes of DBpedia ontology)
 * http://dbpedia.org/sparql﻿ (to run a SPARQL query e.g. example below to discover more)
 
-_one SPARQL query example_: # object is from type #Software and combine it with objects from type #Work:
+*one SPARQL query example:* # object is from type #Software and combine it with objects from type #Work:
 
 <pre><code class="javascript">
 PREFIX dbpedia0: <http://dbpedia.org/ontology/>
