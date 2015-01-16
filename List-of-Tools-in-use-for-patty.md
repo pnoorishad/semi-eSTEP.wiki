@@ -1,10 +1,22 @@
 <h3> Analytics
+
 __Registration:__
+* applications:
+* libraries:
 
  
-__mages to pointclouds:__
+__Images to pointclouds:__
+* applications:
+* libraries:
 
-<h2> Data management
+<h3> Data management
+* database:
+* applications:
+* libraries:
 
-<h2> Visualization/ GUI
+<h3> Visualization/ GUI
+* applications:
+* libraries:
+
+__Existing visualization tools:__
 
