@@ -5,7 +5,7 @@
 * http://mappings.dbpedia.org/server/ontology/classes (all classes of DBpedia ontology)
 * http://dbpedia.org/sparql﻿ (to run a SPARQL query e.g. example below to discover more)
 
-'''One SPARQL query example:''' In the following query, we would like to get all software that have 'visualization' genre. Note that 'Software' and 'Work' are of DBpedia ontology classes. 
+'''One SPARQL query example:''' In the following query, we would like to get all software that have 'Graphics_software' genre. Note that 'Software' and 'Work' are of DBpedia ontology classes. 
 
 <pre><code class="javascript">
 
@@ -25,7 +25,7 @@ WHERE
     ?Tool a dbpedia0:Work .
     ?Tool dbpprop:genre ?genre .
     }
-   FILTER( regex (str(?genre),'Visualization' )) .    
+   FILTER( regex (str(?genre),'Graphics_software' )) .    
 }
 </code></pre>
 
