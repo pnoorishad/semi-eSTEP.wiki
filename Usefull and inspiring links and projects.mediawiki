@@ -1,12 +1,12 @@
-*Links:*
+'''Links:'''
 
 * Basic tutorials on networks: http://www.clementlevallois.net
 * Good hints on Javascript: https://github.com/NLeSC/kb/wiki/JavaScript
 * Simple to follow tutorial on Javascript: https://www.youtube.com/user/learncodeacademyLearnCode 
 
-*Porjects:*
+'''Porjects:'''
 
-__Jurrian Spaaks__ and __Stefan Verhoeven__ pointed out these projects as spins off of our (direct/indirect) conversation over this project:
+'''Jurrian Spaaks''' and '''Stefan Verhoeven''' pointed out these projects after/during our (direct/indirect) conversation over this project:
 
 * as potential visual interface:
 ** http://blogs.oii.ox.ac.uk/vis/?page_id=115 (https://github.com/oxfordinternetinstitute/InteractiveVis/)
