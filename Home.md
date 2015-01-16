@@ -6,7 +6,6 @@ Main idea is to discover more about a certain topic/technology that one knows at
 * Discovering what we do not know is simple. One can find similar (in a specific aspcet, which is subject to the user's query) technologies to what he/she already knows of.
 
 
-A lot can be said here but let's save time at this stage and get started with a use-case: we choose patty project at NLeSC as the proof of concept. I will come back to compelting this soon.
+A lot can be said here but let's save time at this stage and get started with a use-case: we choose patty project at NLeSC as the proof of concept. I will come back to compelting this soon and give you a summay of my research in this field.
 
-For now,
 
