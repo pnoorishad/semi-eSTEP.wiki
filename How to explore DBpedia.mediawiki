@@ -5,7 +5,7 @@
 * http://mappings.dbpedia.org/server/ontology/classes (all classes of DBpedia ontology)
 * http://dbpedia.org/sparql﻿ (to run a SPARQL query e.g. example below to discover more)
 
-*one SPARQL query example:* # object is from type #Software and combine it with objects from type #Work:
+'''one SPARQL query example:''' #object is from type #Software and combine it with objects from type #Work:
 
 <pre><code class="javascript">
 PREFIX dbpedia0: <http://dbpedia.org/ontology/>
