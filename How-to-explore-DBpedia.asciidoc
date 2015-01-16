@@ -5,8 +5,9 @@ _To explore DBpedia_, for our case, find similar technologies to what we already
 * http://mappings.dbpedia.org/server/ontology/classes (all classes of DBpedia ontology)
 * http://dbpedia.org/sparql﻿ (to run a SPARQL query e.g. example below to discover more)
 
-_one SPARQL query example_: # object is from type #Software and combine it with objects from type #Work
-<!-- language: sparql -->
+_one SPARQL query example_: # object is from type #Software and combine it with objects from type #Work:
+
+'''sparql
 PREFIX dbpedia0: <http://dbpedia.org/ontology/>
 PREFIX dbpprop: <http://dbpedia.org/property/>
 
@@ -24,5 +25,6 @@ WHERE
     }
    FILTER( regex (str(?genre),'Visualization' )) .    
 }
+'''
 
 lablablab....
