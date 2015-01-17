@@ -6,13 +6,20 @@
 * Simple to follow tutorial on Javascript: https://www.youtube.com/user/learncodeacademyLearnCode 
 * Jurrian's collections of information about this project: https://github.com/jspaaks/estep-graphdb/wiki
 * SPARQL Endpoints Status: http://labs.mondeca.com/sparqlEndpointsStatus/details/dbpedia.html
+* Linked datasets:
+** http://linkedlifedata.com/
+** ...
 
 '''Porjects:'''
 
-'''Jurrian Spaaks''' and '''Stefan Verhoeven''' pointed out these projects after/during our (direct/indirect) conversation over this project:
-
 * '''DBpedia''' itself:
 ** https://github.com/dbpedia/dbpedia/tree/master/relfinder
+
+* '''DBpedia Applications''' including some visual interfaces (http://wiki.dbpedia.org/Applications):
+** https://github.com/dbpedia/dbpedia/tree/master/tutorials/relfinder_search
+** https://github.com/dbpedia/dbpedia/tree/master/tutorials/ranked_keyword_search
+
+'''Jurrian Spaaks''' and '''Stefan Verhoeven''' pointed out these projects after/during our (direct/indirect) conversation over this project:
 
 * as potential visual interface:
 ** http://blogs.oii.ox.ac.uk/vis/?page_id=115 (https://github.com/oxfordinternetinstitute/InteractiveVis/)
@@ -22,12 +29,5 @@
 * accessory in what we want to get at:
 ** https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki/Introduction (has a web-app). Try this: http://dbpedia-spotlight.github.io/demo/". Apparently, you can get a JSON file from this.... Need to try it myself...
 
-* Linked datasets:
-** http://linkedlifedata.com/
-** ...
-
-* '''DBpedia Applications''' including some visual interfaces (http://wiki.dbpedia.org/Applications):
-** https://github.com/dbpedia/dbpedia/tree/master/tutorials/relfinder_search
-** https://github.com/dbpedia/dbpedia/tree/master/tutorials/ranked_keyword_search
 
 
