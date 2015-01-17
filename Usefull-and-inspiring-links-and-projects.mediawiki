@@ -11,6 +11,9 @@
 
 '''Jurrian Spaaks''' and '''Stefan Verhoeven''' pointed out these projects after/during our (direct/indirect) conversation over this project:
 
+* '''DBpedia''' itself:
+** https://github.com/dbpedia/dbpedia/tree/master/relfinder
+
 * as potential visual interface:
 ** http://blogs.oii.ox.ac.uk/vis/?page_id=115 (https://github.com/oxfordinternetinstitute/InteractiveVis/)
 ** http://www.yasiv.com/amazon#/Search?q=Cryptonomicon&category=Books&lang=US
