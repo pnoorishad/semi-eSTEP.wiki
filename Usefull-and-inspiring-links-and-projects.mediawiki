@@ -23,7 +23,8 @@
 ** http://linkedlifedata.com/
 ** ...
 
-* DBpedia Applications including some visual interfaces (http://wiki.dbpedia.org/Applications):
-** 
+* '''DBpedia Applications''' including some visual interfaces (http://wiki.dbpedia.org/Applications):
+** https://github.com/dbpedia/dbpedia/tree/master/tutorials/relfinder_search
+** https://github.com/dbpedia/dbpedia/tree/master/tutorials/ranked_keyword_search
 
 
