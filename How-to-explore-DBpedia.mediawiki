@@ -30,3 +30,5 @@ WHERE
 </code></pre>
 
 For our project, we run a bit more complex queries.:)
+
+'''GREAT read:''' Accessing the DBpedia Data Set over the Web (http://wiki.dbpedia.org/OnlineAccess?v=whw)
