@@ -23,3 +23,7 @@
 ** http://linkedlifedata.com/
 ** ...
 
+* DBpedia Applications including some visual interfaces (http://wiki.dbpedia.org/Applications):
+** 
+
+
