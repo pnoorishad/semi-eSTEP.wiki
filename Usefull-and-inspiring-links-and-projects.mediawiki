@@ -19,6 +19,8 @@
 ** https://github.com/dbpedia/dbpedia/tree/master/tutorials/relfinder_search
 ** https://github.com/dbpedia/dbpedia/tree/master/tutorials/ranked_keyword_search
 
+* '''Sgvizler''' is a javascript which renders the result of SPARQL SELECT queries into charts or html elements. (http://dev.data2000.no/sgvizler/)
+
 '''Jurrian Spaaks''' and '''Stefan Verhoeven''' pointed out these projects after/during our (direct/indirect) conversation over this project:
 
 * as potential visual interface:
