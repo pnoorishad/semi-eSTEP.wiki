@@ -9,6 +9,7 @@
 * Linked datasets:
 ** http://linkedlifedata.com/
 ** ...
+* json to csv conversion: https://json-csv.com/
 * validate/modify/correct your json file: http://jsonlint.com/
 
 '''Porjects:'''
