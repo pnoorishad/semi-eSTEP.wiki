@@ -9,7 +9,7 @@
 * Linked datasets:
 ** http://linkedlifedata.com/
 ** ...
-* modify/correct your json file: http://jsonlint.com/
+* validate/modify/correct your json file: http://jsonlint.com/
 
 '''Porjects:'''
 
