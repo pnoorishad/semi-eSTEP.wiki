@@ -11,6 +11,7 @@
 ** ...
 * json to csv conversion: https://json-csv.com/
 * validate/modify/correct your json file: http://jsonlint.com/
+* CSV parser (a list of nodes will be converted to a network): https://github.com/seinecle/Plugins-for-Gephi/blob/master/ExcelCsvImporter/src/Parsers/CsvParser.java
 
 '''Porjects:'''
 
